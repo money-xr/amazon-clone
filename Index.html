@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA_Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="main">
+        <header>
+            <!-- Navbar 1 -->
+            <div class="navbar">
+                <div class="nav-logo border">
+                    <div class="logo"> </div>
+                </div>
+                <!-- Location Box -->
+                <div class="nav-address border">
+                    <p class="add-first">Deliver to</p>
+                    <div class="add-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="add-second">India</p>
+                    </div>
+                </div>
+                <!-- Search Box -->
+                <div class="nav-search ">
+                    <select class="search-select">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="search-input">
+                    <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                </div>
+                <!-- Language Box -->
+                <div class="language border">
+                    <div class="flag"><i class="fa-solid fa-language"></i></div>
+                    <select class="select-lan">
+                        <option><b>En</b></option>
+                    </select>
+                </div>
+
+                <!-- SignIn Box -->
+                <div class="nav-signin border">
+                    <p class="nav-first">Hello, sign in</p>
+                    <p class="nav-second">Account & Lists</p>
+                </div>
+
+                <!-- Retur&Order box -->
+                <div class="nav-return border">
+                    <p class="nav-first">Returns</p>
+                    <p class="nav-second">& Orders</p>
+                </div>
+
+                <!-- Cart box -->
+                <div class="nav-cart border">
+                    <i class="fa-solid fa-cart-shopping" style="font-size: 30px;"></i>
+                    <p class="cart">Cart</p>
+                </div>
+            </div>
+        </header>
+        <div id="fakeNavbar"></div>
+
+        <!-- Navbar 2 -->
+        <div id="nav2">
+            <div class="nav2-box1 border">
+                <i class="fa-solid fa-bars" style="font-size: 20px;"></i>
+                <p class="all">All</p>
+            </div>
+
+            <div class="nav2-box2 border">
+                <p>Amazon Bazar</p>
+            </div>
+
+            <div class="nav2-box2 border">
+                <p>Today's Deals</p>
+            </div>
+
+            <div class="nav2-box2 border">
+                <p>Prime Video</p>
+            </div>
+
+            <div class="nav2-box2 border">
+                <p>Gift Card's</p>
+            </div>
+
+            <div class="nav2-box2 border">
+                <p>Sell</p>
+            </div>
+
+            <div class="nav2-box2 border">
+                <p>Registry</p>
+            </div>
+
+            <div class="nav2-box2 border">
+                <p>Customer Service</p>
+            </div>
+        </div>
+
+        <!-- Main Section -->
+        <h2 class="main-heading">
+            <span>Back to School</span>
+        </h2>
+        <hr Style="width: 95%; margin: auto; margin-bottom: 20px;">
+
+        <div class="school-grid">
+            <div class="school-item">
+                <div class="item-img backpack-img"></div>
+                <p>Backpacks</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img lunchbox-img"></div>
+                <p>Lunch Box</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img waterbottle-img"></div>
+                <p>Water Bottle</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img filefolder-img"></div>
+                <p>Files & Folders</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img planner-img"></div>
+                <p>Planner</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img electronics-img"></div>
+                <p>Electronics</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img clothes-img"></div>
+                <p>Clothing</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img shoes-img"></div>
+                <p>Shoes</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img sports-img"></div>
+                <p>Sports Gear</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img supplies-img"></div>
+                <p>Art Supplies</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img care-img"></div>
+                <p>Personal Care</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img stationery-img"></div>
+                <p>Stationery</p>
+            </div>
+        </div>
+
+        <hr Style="width: 95%; margin: auto; margin-top: 20px;">
+
+        <!-- Grid -->
+        <div class="price-list">
+            <h2 class="main-heading">
+                <span>College Budget Finds</span>
+            </h2>
+
+            <div class="price">
+                <p class="price-text">Under ₹500</p>
+            </div>
+
+            <div class="price">
+                <p class="price-text">₹500 To ₹1000</p>
+            </div>
+
+            <div class="price">
+                <p class="price-text">₹1000 To ₹2000</p>
+            </div>
+
+            <div class="price">
+                <p class="price-text">₹2000 &amp; Above</p>
+            </div>
+        </div>
+
+        <hr Style="width: 95%; margin: auto; margin-top: 20px;">
+
+        <!-- Grid2 -->
+        <h2 class="main-heading">
+            <span>School Must-Haves For Less</span>
+        </h2>
+        <div class="school-grid">
+            <div class="school-item">
+                <div class="item-img arl_supplies-img"></div>
+                <p>Art Supplies</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img giftsets-img"></div>
+                <p>Gift Sets</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img writing-supplies-img"></div>
+                <p>Writing supplies</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img party-supplies-img"></div>
+                <p>Party supplies</p>
+            </div>
+        </div>
+        <hr Style="width: 95%; margin: auto; margin-top: 20px;">
+
+        <!-- Grid3 -->
+        <h2 class="main-heading">
+            <span>Off To College</span>
+        </h2>
+        <hr Style="width: 95%; margin: auto; margin-top: 20px;">
+
+        <div class="school-grid">
+            <div class="school-item">
+                <div class="item-img deals-img"></div>
+                <p>Deals</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img elect-img"></div>
+                <p>Electronics</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img stud-img"></div>
+                <p>Study Supplies</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img organizer-img"></div>
+                <p>Files & Organizer</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img bag-img"></div>
+                <p>Backpacks</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img fashion-img"></div>
+                <p>Fashion</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img footw-img"></div>
+                <p>Footwear</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img fit-img"></div>
+                <p>Sports & Fitness</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img books-img"></div>
+                <p>Books</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img beauty-img"></div>
+                <p>Beauty</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img dorm-img"></div>
+                <p>Dorm Essentials</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img dormfurn-img"></div>
+                <p>Dorm Furniture</p>
+            </div>
+        </div>
+        <hr Style="width: 95%; margin: auto; margin-top: 20px;">
+
+        <!-- Grid -->
+        <div class="price-list">
+            <h2 class="main-heading">
+                <span>College Budget Finds</span>
+            </h2>
+
+            <div class="price">
+                <p class="price-text">Under ₹500</p>
+            </div>
+
+            <div class="price">
+                <p class="price-text">₹500 To ₹1000</p>
+            </div>
+
+            <div class="price">
+                <p class="price-text">₹1000 To ₹2000</p>
+            </div>
+
+            <div class="price">
+                <p class="price-text">₹2000 &amp; Above</p>
+            </div>
+        </div>
+        <hr Style="width: 95%; margin: auto; margin-top: 20px;">
+
+        <!-- Grid4 -->
+        <h2 class="main-heading">
+            <span>Explore more Off to College</span>
+        </h2>
+        <div class="school-grid">
+            <div class="school-item">
+                <div class="item-img art-img"></div>
+                <p>Art Supplies</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img gift-img"></div>
+                <p>Gifting</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img p_supplies-img"></div>
+                <p>Party supplies</p>
+            </div>
+
+            <div class="school-item">
+                <div class="item-img gaming-img"></div>
+                <p>Gaming Store</p>
+            </div>
+        </div>
+        <hr Style="width: 95%; margin: auto; margin-top: 20px;"><br><br><br><br>
+
+        <!-- Div-Footer -->
+        <div id="nav-footer">
+            <p class="all" style="align-items: center;">Back to top</p>
+        </div>
+
+        <footer class="amazon-footer">
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Get to Know Us</h3>
+                    <p>Careers</p>
+                    <p>Blog</p>
+                    <p>About Amazon</p>
+                    <p>Investor Relations</p>
+                    <p>Amazon Devices</p>
+                    <p>Amazon Science</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Make Money with Us</h3>
+                    <p>Sell products on Amazon</p>
+                    <p>Sell on Amazon Business</p>
+                    <p>Sell apps on Amazon</p>
+                    <p>Become an Affiliate</p>
+                    <p>Advertise Your Products</p>
+                    <p>Self-Publish with Us</p>
+                    <p>Host an Amazon Hub</p>
+                    <p>&rsaquo; See More Make Money with Us</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Amazon Payment Products</h3>
+                    <p>Amazon Business Card</p>
+                    <p>Shop with Points</p>
+                    <p>Reload Your Balance</p>
+                    <p>Amazon Currency Converter</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Let Us Help You</h3>
+                    <p>Amazon and COVID-19</p>
+                    <p>Your Account</p>
+                    <p>Your Orders</p>
+                    <p>Shipping Rates &amp; Policies</p>
+                    <p>Returns &amp; Replacements</p>
+                    <p>Manage Your Content and Devices</p>
+                    <p>Help</p>
+                </div>
+            </div>
+
+            <div class="footer-settings">
+                <img src="Amazon-Logo.png" alt="Amazon" class="footer-logo">
+                <div class="footer-setting footer-language">
+                    <i class="fa-solid fa-globe"></i>
+                    <select class="footer-language-select">
+                        <option>English</option>
+                        <option>English - EN</option>
+                        <option>espa&ntilde;ol - ES</option>
+                        <option>&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577; - AR</option>
+                        <option>Deutsch - DE</option>
+                        <option>&#1506;&#1489;&#1512;&#1497;&#1514; - HE</option>
+                        <option>&#54620;&#44397;&#50612; - KO</option>
+                        <option>portugu&ecirc;s - PT</option>
+                        <option>&#20013;&#25991; (&#31616;&#20307;) - ZH</option>
+                        <option>&#20013;&#25991; (&#32321;&#39636;) - ZH</option>
+                    </select>
+                    <i class="fa-solid fa-sort"></i>
+                    <div class="language-options">
+                        <p>Change language</p>
+                        <label><input type="radio" name="footer-language" checked> English - EN</label>
+                        <label><input type="radio" name="footer-language"> espa&ntilde;ol - ES</label>
+                        <label><input type="radio" name="footer-language">
+                            &#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577; - AR</label>
+                        <label><input type="radio" name="footer-language"> Deutsch - DE</label>
+                        <label><input type="radio" name="footer-language"> &#1506;&#1489;&#1512;&#1497;&#1514; -
+                            HE</label>
+                        <label><input type="radio" name="footer-language"> &#54620;&#44397;&#50612; - KO</label>
+                        <label><input type="radio" name="footer-language"> portugu&ecirc;s - PT</label>
+                        <label><input type="radio" name="footer-language"> &#20013;&#25991; (&#31616;&#20307;) -
+                            ZH</label>
+                        <label><input type="radio" name="footer-language"> &#20013;&#25991; (&#32321;&#39636;) -
+                            ZH</label>
+                    </div>
+                </div>
+                <div class="footer-setting">&#8377; INR - Indian Rupee</div>
+                <div class="footer-setting"><i class="fa-solid fa-language"></i> United States</div>
+            </div>
+
+            <div class="footer-services">
+                <div>
+                    <h4>Amazon Music</h4>
+                    <p>Stream millions<br>of songs</p>
+                </div>
+                <div>
+                    <h4>Amazon Ads</h4>
+                    <p>Reach customers<br>wherever they<br>spend their time</p>
+                </div>
+                <div>
+                    <h4>6pm</h4>
+                    <p>Score deals<br>on fashion brands</p>
+                </div>
+                <div>
+                    <h4>AbeBooks</h4>
+                    <p>Books, art<br>&amp; collectibles</p>
+                </div>
+                <div>
+                    <h4>ACX</h4>
+                    <p>Audiobook<br>Publishing<br>Made Easy</p>
+                </div>
+                <div>
+                    <h4>Sell on Amazon</h4>
+                    <p>Start a Selling<br>Account</p>
+                </div>
+                <div>
+                    <h4>Veeqo</h4>
+                    <p>Shipping Software<br>Inventory<br>Management</p>
+                </div>
+                <div>
+                    <h4>Amazon Business</h4>
+                    <p>Everything For<br>Your Business</p>
+                </div>
+                <div>
+                    <h4>AmazonGlobal</h4>
+                    <p>Ship Orders<br>Internationally</p>
+                </div>
+                <div>
+                    <h4>Amazon Web Services</h4>
+                    <p>Scalable Cloud<br>Computing<br>Services</p>
+                </div>
+                <div>
+                    <h4>Audible</h4>
+                    <p>Listen to Books &amp;<br>Original Audio<br>Performances</p>
+                </div>
+                <div>
+                    <h4>Box Office Mojo</h4>
+                    <p>Find Movie<br>Box Office Data</p>
+                </div>
+                <div>
+                    <h4>Goodreads</h4>
+                    <p>Book reviews<br>&amp;<br>recommendations</p>
+                </div>
+                <div>
+                    <h4>IMDb</h4>
+                    <p>Movies, TV<br>&amp; Celebrities</p>
+                </div>
+                <div>
+                    <h4>IMDbPro</h4>
+                    <p>Get Info<br>Entertainment<br>Professionals Need</p>
+                </div>
+                <div>
+                    <h4>Kindle Direct Publishing</h4>
+                    <p>Indie Digital &amp;<br>Print Publishing<br>Made Easy</p>
+                </div>
+                <div>
+                    <h4>Prime Video Direct</h4>
+                    <p>Video Distribution<br>Made Easy</p>
+                </div>
+                <div>
+                    <h4>Shopbop</h4>
+                    <p>Designer<br>Fashion Brands</p>
+                </div>
+                <div>
+                    <h4>Woot!</h4>
+                    <p>Deals and<br>Shenanigans</p>
+                </div>
+                <div>
+                    <h4>Zappos</h4>
+                    <p>Shoes &amp;<br>Clothing</p>
+                </div>
+                <div>
+                    <h4>Ring</h4>
+                    <p>Smart Home<br>Security Systems</p>
+                </div>
+                <div></div>
+                <div>
+                    <h4>eero WiFi</h4>
+                    <p>Stream 4K Video<br>in Every Room</p>
+                </div>
+                <div>
+                    <h4>Blink</h4>
+                    <p>Smart Security<br>for Every Home</p>
+                </div>
+                <div>
+                    <h4>Neighbors App</h4>
+                    <p>Real-Time Crime<br>&amp; Safety Alerts</p>
+                </div>
+                <div>
+                    <h4>PillPack</h4>
+                    <p>Pharmacy<br>Simplified</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Conditions of Use&nbsp;&nbsp;&nbsp; Privacy Notice&nbsp;&nbsp;&nbsp; Consumer Health Data Privacy
+                    Disclosure&nbsp;&nbsp;&nbsp; Your Ads Privacy Choices</p>
+                <p>&copy; 1996-2026, Amazon.com, Inc. or its affiliates</p>
+            </div>
+        </footer>
+
+
+    </div>
+</body>
+
+</html>
