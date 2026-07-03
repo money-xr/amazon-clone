@@ -34,6 +34,10 @@ This project is a practice clone of the Amazon homepage created to improve my fr
 - Add shopping cart
 - Add search functionality
 
+## Live Demo
+
+👉 https://money-xr.github.io/amazon-clone/
+
 ## Disclaimer
 
 This project is for educational purposes only and is not affiliated with or endorsed by Amazon.
